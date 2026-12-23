@@ -2,6 +2,8 @@ module github.com/sablierapp/sablier-caddy-plugin
 
 go 1.26.0
 
+toolchain go1.27.5
+
 require (
 	github.com/caddyserver/caddy/v2 v2.11.9
 	github.com/sablierapp/sablier/client v0.1.0
