@@ -1,4 +1,4 @@
-ARG CADDY_VERSION=2.10.0
+ARG CADDY_VERSION=2.11.9
 FROM caddy:${CADDY_VERSION}-builder AS builder
 
 RUN xcaddy build \
