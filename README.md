@@ -27,7 +27,7 @@ You must build a custom version of [Caddy](https://caddyserver.com) with this pl
 FROM caddy:2.11.9-builder AS builder
 
 RUN xcaddy build \
-    --with github.com/sablierapp/sablier-caddy-plugin@v1.0.2 # x-release-please-version
+    --with github.com/sablierapp/sablier-caddy-plugin@v1.0.3 # x-release-please-version
 
 FROM caddy:2.11.9
 
